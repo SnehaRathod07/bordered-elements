@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,
+    rgba(0,255,128,0.2),
+    rgba(255,165,0,0.2),
+    rgba(0,128,255,0.2),
+    rgba(128, 0, 128, 0.2));
+    margin:0;
+    padding:0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+.main-heading{
+    display: block;
+    width:100%;
+    text-align: center;
+    font-size: 2.5em;
+    margin: 0 auto 30px auto;
+    color:transparent;
+    background: linear-gradient(to right, #006400, #00008b, #ff8c00);
+    background-clip: text;
+    animation:check1 linear infinite 4s;
+}
+
+@keyframes check1{
+    0%{
+    color:transparent;
+    background: linear-gradient(to right, #006400, #00008b, #ff8c00);
+    background-clip: text; 
+    }
+    100%{
+    color:transparent;
+    background: linear-gradient(to right, #006400, #00008b, #ff8c00);
+    background-clip: text;
+    }
+}
+
+.card-container{
+    margin-top:20px;
+    display: flex;
+    gap:30px;
+    flex-wrap:nowrap;
+}
+
+.card{
+    width:300px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    position:relative;
+    overflow:hidden;
+    text-align: center;
+}
+
+.card img{
+    width:100%;
+    height:auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h2{
+    font-size: 1.4em;
+    margin-bottom: 8px;
+    color:#fd9644;
+}
+
+.card p{
+    font-size: 1em;
+    margin-bottom: 18px;
+    color:#333;
+}
+
+.card a{
+    color:#0066cc;
+    text-decoration: none;
+    transition: all ease-in 0.2s;
+}
+
+.card a:hover{
+    color:#ff7f50;
+}
+
+.button1-container{
+    width: 10vw;
+    margin: 5px auto;
+    background: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    display: grid;
+    place-content: center;
+    border: 1px solid #f2f2f2;
+}
+.button1-container button{
+    width: 100px;
+    height: 50px;
+    background: white;
+    font-size: 1.02em;
+    font-weight: bold;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    transition: all ease-in 0.2s;
+}
+.button1-container button::after{
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top:0;
+    left: 0;
+    border-top: 3px solid black;
+    border-left: 3px solid black;
+    border-image: linear-gradient(135deg, #00b894, #0984e3, #fd9644)1;
+    transition: all ease-in 0.2s;
+    border-top-left-radius: 5px;
+}
+.button1-container button::before{
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    bottom:0;
+    right: 0;
+    border-bottom: 3px solid black;
+    border-right: 3px solid black;
+    border-image: linear-gradient(135deg, #00b894, #0984e3, #fd9644)1;
+    transition: all ease-in 0.2s;
+    border-bottom-right-radius: 5px;
+}
+.button1-container button:hover::after,
+.button1-container button:hover::before{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+.button1-container button:hover{
+    color: transparent;
+    background: linear-gradient(135deg, #00b894, #0984e3, #fd9644);
+    background-clip: text;
+}
+
+.button2-container{
+    width: 10vw;
+    margin: 5px auto;
+    background: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    display: grid;
+    place-content: center;
+    border: 1px solid #f2f2f2;
+}
+.button2-container button{
+    width: 100px;
+    height: 50px;
+    background: white;
+    font-size: 1.02em;
+    font-weight: bold;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    transition: all ease-in 0.2s;
+}
+.button2-container button::after{
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top:0;
+    right: 0;
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    border-image: linear-gradient(135deg, #00b894, #0984e3, #fd9644)1;
+    transition: all ease-in 0.2s;
+    border-top-right-radius: 5px;
+}
+.button2-container button::before{
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    bottom:0;
+    left: 0;
+    border-bottom: 3px solid black;
+    border-left: 3px solid black;
+    border-image: linear-gradient(135deg, #00b894, #0984e3, #fd9644)1;
+    transition: all ease-in 0.2s;
+    border-bottom-left-radius: 5px;
+}
+.button2-container button:hover::after,
+.button2-container button:hover::before{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+.button2-container button:hover{
+    color: transparent;
+    background: linear-gradient(135deg, #00b894, #0984e3, #fd9644);
+    background-clip: text;
+}
+@media (max-width: 900px) {
+  .card-container { flex-wrap: wrap; justify-content: center; }
+  .card { width: 85%; max-width: 300px; }
+  .button1-container, .button2-container { width: 40vw; }
+}
+@media (max-width: 480px) { .button1-container, .button2-container { width: 70vw; } }
